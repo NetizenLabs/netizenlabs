@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og';
 
 export const runtime = 'edge';
-export const alt = 'Netizen Labs - AI Content Studio';
+export const alt = 'Netizen Labs - Privacy-first web tools, content sites and video channels';
 export const size = {
   width: 1200,
   height: 630,
@@ -69,7 +69,7 @@ export default async function Image() {
             zIndex: 10,
           }}
         >
-          We Build AI Content Brands People Actually Watch.
+          Privacy-first web tools. Content sites. Video channels.
         </div>
 
         {/* Footer/Pill */}
@@ -88,7 +88,11 @@ export default async function Image() {
           }}
         >
           <div style={{ width: '12px', height: '12px', background: '#d9835f', borderRadius: '50%' }} />
-          <span>1.2M views in 30 days • AI video for brands</span>
+          <span>WebToolkit Pro • 160 free developer tools</span>
+        </div>
+
+        <div style={{ display: 'flex', marginTop: '28px', fontSize: '22px', color: 'rgba(255, 255, 255, 0.55)', zIndex: 10 }}>
+          netizenlabs.online
         </div>
       </div>
     ),
