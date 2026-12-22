@@ -8,7 +8,7 @@ export default function Team() {
         <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
           <div className="max-w-2xl">
             <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-4">The Founder</h2>
-            <p className="text-lg opacity-80">Netizen Labs is a one-person studio with a system behind it — you always work directly with the person who makes the videos.</p>
+            <p className="text-lg opacity-80">Netizen Labs is a one-person studio with a system behind it — you always work directly with the person who builds the tools and makes the videos.</p>
           </div>
         </div>
 
@@ -21,9 +21,9 @@ export default function Team() {
             </div>
             
             <h3 className="text-2xl font-bold mb-2">Abu Sufyan</h3>
-            <p className="text-sm font-mono text-[var(--accent)] mb-4">Founder &amp; AI Video Creator</p>
+            <p className="text-sm font-mono text-[var(--accent)] mb-4">Founder, Netizen Labs</p>
             <p className="opacity-70 mb-6 leading-relaxed">
-              AI video creator based in Lahore, working worldwide. He produces short-form content daily with Google Flow / Veo, runs the Netizen Labs channel network, and designs the studio&apos;s digital products and books.
+              Solo indie maker based in Lahore, working worldwide. He builds privacy-first web tools and content sites, and produces the Netizen Labs video channel network and digital products.
             </p>
             
             <Link 
