@@ -60,7 +60,7 @@ export default async function Image() {
         <div
           style={{
             display: 'flex',
-            fontSize: '84px',
+            fontSize: '68px',
             fontWeight: '900',
             letterSpacing: '-0.05em',
             textAlign: 'center',
