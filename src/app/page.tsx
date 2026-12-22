@@ -28,12 +28,12 @@ export default function Home() {
 
           {/* Headline */}
           <h1 className="text-5xl md:text-7xl lg:text-[5rem] font-extrabold tracking-tight mb-8 hero-enter delay-50 leading-[1.05]">
-            We Build AI Content Brands <br className="hidden md:block" /> People Actually Watch.
+            Privacy-first web tools. <br className="hidden md:block" /> Content sites. Video channels.
           </h1>
 
           {/* Subheadline */}
           <p className="text-lg md:text-xl opacity-70 max-w-2xl mb-12 leading-relaxed hero-enter delay-100">
-            Netizen Labs is an AI content studio. We research, produce and publish short-form video channels, digital products and books — and we put the same video engine to work for brands.
+            Netizen Labs is a solo indie studio run by Abu Sufyan in Lahore. We build WebToolkit Pro — 160 free developer tools that run entirely in your browser — plus content sites and video channels researched first, published on a cadence, and judged on real numbers.
           </p>
 
           {/* CTAs */}
@@ -76,6 +76,32 @@ export default function Home() {
         </div>
       </section>
       
+
+      {/* Tools & Sites */}
+      <section id="tools-sites" className="py-24 bg-[var(--background)] border-t border-[var(--foreground)]/5">
+        <div className="max-w-6xl mx-auto px-6">
+          <div className="max-w-2xl mb-16">
+            <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-4">Tools &amp; Sites</h2>
+            <p className="text-lg opacity-80">Privacy-first web tools and content sites, built and run in the open.</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[
+              { name: 'WebToolkit Pro', href: 'https://wtkpro.site', domain: 'wtkpro.site', desc: '160 free, privacy-first developer tools. Formatting, decoding, converting, validating — all client-side, your input never leaves your machine.' },
+              { name: 'TradeConvert', href: 'https://tradeconvert.pro', domain: 'tradeconvert.pro', desc: 'Trade and unit calculators with exact answers.' },
+              { name: 'Route & Rucksack', href: 'https://routeandrucksack.site', domain: 'routeandrucksack.site', desc: 'Hiking gear guides and Pakistan trekking guides.' },
+              { name: 'Small Space Sorted', href: 'https://smallspacesorted.site', domain: 'smallspacesorted.site', desc: 'Small-home organization for renters.' },
+              { name: 'Counting The Cold', href: 'https://www.youtube.com/@CountingTheCold', domain: 'youtube.com/@CountingTheCold', desc: 'Animated survival stories, new episode every 3 days.' },
+            ].map((site) => (
+              <Link key={site.name} href={site.href} target="_blank" rel="noopener noreferrer" className="group rounded-3xl border border-[var(--foreground)]/10 p-8 hover:bg-[var(--foreground)]/5 transition-colors">
+                <h3 className="text-2xl font-bold mb-2">{site.name}</h3>
+                <p className="text-sm font-mono text-[var(--accent)] mb-4">{site.domain}</p>
+                <p className="opacity-70 leading-relaxed">{site.desc}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <Portfolio />
       <Products />
       <Services />
@@ -86,7 +112,7 @@ export default function Home() {
       <section className="py-16 bg-[var(--background)]">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <p className="text-sm md:text-base opacity-50 leading-relaxed font-mono">
-            Netizen Labs is an AI content studio run by Abu Sufyan in Lahore, working worldwide. We produce AI-generated short-form video for YouTube Shorts, Facebook Reels and TikTok, publish digital planners and workbooks under CareNest and Planners &amp; Printables Studio, and release large-print puzzle and coloring books on Amazon KDP. For brands, we offer AI video production, AI UGC ad creatives and channel building.
+            Netizen Labs is a solo indie studio run by Abu Sufyan in Lahore, working worldwide, building privacy-first web tools such as WebToolkit Pro (160 free developer tools), content sites, and video channels. We produce AI-generated short-form video for YouTube Shorts, Facebook Reels and TikTok, publish digital planners and workbooks under CareNest and Planners &amp; Printables Studio, and release large-print puzzle and coloring books on Amazon KDP. For brands, we offer AI video production, AI UGC ad creatives and channel building.
           </p>
         </div>
       </section>

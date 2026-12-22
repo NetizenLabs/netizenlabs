@@ -63,7 +63,7 @@ export default function RootLayout({
     "name": "Netizen Labs",
     "url": "https://netizenlabs.online",
     "logo": "https://netizenlabs.online/logo.png",
-    "description": "AI content studio building short-form video channels, digital products and books, and producing AI video and UGC creatives for brands.",
+    "description": "Solo indie studio building privacy-first web tools, content sites and video channels, plus digital products and AI video for brands.",
     "sameAs": [
       "https://www.youtube.com/@orangecatchaos11",
       "https://safyan1.gumroad.com",
@@ -80,7 +80,7 @@ export default function RootLayout({
         "name": "What does Netizen Labs do?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Netizen Labs is an AI content studio. We research, produce and publish our own short-form video channels and pages on YouTube and Facebook, sell digital planners, organisers and books, and produce AI video for brands."
+          "text": "Netizen Labs is a solo indie studio building privacy-first web tools (WebToolkit Pro, 160 free developer tools), content sites, and video channels on YouTube and Facebook. We also sell digital planners and books, and produce AI video for brands."
         }
       },
       {
