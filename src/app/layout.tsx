@@ -14,17 +14,17 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Netizen Labs | AI Content Studio",
+    default: "Netizen Labs | Privacy-First Web Tools, Content Sites & Video Channels",
     template: "%s | Netizen Labs",
   },
-  description: "Netizen Labs is an AI content studio. We build short-form video channels, digital products and books — and produce AI video for brands. Our series passed 1.2M views in 30 days.",
+  description: "Solo indie studio building WebToolkit Pro (160 free developer tools), content sites, and video channels.",
   keywords: ["AI Content Studio", "AI Video Production", "AI UGC", "Short-Form Video", "YouTube Shorts", "Facebook Reels", "Faceless Channels", "Digital Products", "AI Video Creator"],
   authors: [{ name: "Abu Sufyan" }],
   creator: "Netizen Labs",
   metadataBase: new URL("https://netizenlabs.online"),
   openGraph: {
-    title: "Netizen Labs | AI Content Studio",
-    description: "We build AI content brands people actually watch — and produce AI video for brands.",
+    title: "Netizen Labs | Privacy-First Web Tools, Content Sites & Video Channels",
+    description: "Solo indie studio building WebToolkit Pro (160 free developer tools), content sites, and video channels.",
     url: "https://netizenlabs.online",
     siteName: "Netizen Labs",
     locale: "en_US",
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Netizen Labs | AI Content Studio",
-    description: "We build AI content brands people actually watch — and produce AI video for brands.",
+    title: "Netizen Labs | Privacy-First Web Tools, Content Sites & Video Channels",
+    description: "Solo indie studio building WebToolkit Pro (160 free developer tools), content sites, and video channels.",
     creator: "@WebToolkitPro",
   },
   robots: {
