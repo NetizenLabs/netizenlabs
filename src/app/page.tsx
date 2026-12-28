@@ -90,6 +90,9 @@ export default function Home() {
               { name: 'TradeConvert', href: 'https://tradeconvert.pro', domain: 'tradeconvert.pro', desc: 'Trade and unit calculators with exact answers.' },
               { name: 'Route & Rucksack', href: 'https://routeandrucksack.site', domain: 'routeandrucksack.site', desc: 'Hiking gear guides and Pakistan trekking guides.' },
               { name: 'Small Space Sorted', href: 'https://smallspacesorted.site', domain: 'smallspacesorted.site', desc: 'Small-home organization for renters.' },
+              { name: 'Tax For Freelancers', href: 'https://taxforfreelancers.online', domain: 'taxforfreelancers.online', desc: '1099 and self-employment tax calculators for US freelancers, with worked examples and quarterly payment due dates.' },
+              { name: 'Severance Calculator', href: 'https://severancecalculator.xyz', domain: 'severancecalculator.xyz', desc: 'Severance and gratuity calculators by country, based on local labor-law formulas.' },
+              { name: 'StudyNova', href: 'https://getstudynova.online', domain: 'getstudynova.online', desc: 'GPA, final-grade, and attendance calculators for students.' },
               { name: 'Counting The Cold', href: 'https://www.youtube.com/@CountingTheCold', domain: 'youtube.com/@CountingTheCold', desc: 'Animated survival stories, new episode every 3 days.' },
             ].map((site) => (
               <Link key={site.name} href={site.href} target="_blank" rel="noopener noreferrer" className="group rounded-3xl border border-[var(--foreground)]/10 p-8 hover:bg-[var(--foreground)]/5 transition-colors">

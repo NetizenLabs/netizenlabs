@@ -20,6 +20,7 @@ export default function Navbar() {
 
         {/* Desktop Links */}
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium opacity-80">
+          <Link href="/#tools-sites" className="transition-colors hover:text-[var(--accent)] active:scale-95">Tools &amp; Sites</Link>
           <Link href="/#channels" className="transition-colors hover:text-[var(--accent)] active:scale-95">Channels</Link>
           <Link href="/#products" className="transition-colors hover:text-[var(--accent)] active:scale-95">Products</Link>
           <Link href="/#services" className="transition-colors hover:text-[var(--accent)] active:scale-95">For Brands</Link>
@@ -61,6 +62,7 @@ export default function Navbar() {
       {isOpen && (
         <div className="md:hidden absolute top-16 left-0 right-0 bg-[var(--background)] border-b border-[var(--foreground)]/5 shadow-xl p-6 flex flex-col gap-6 animate-in slide-in-from-top-2">
           <nav className="flex flex-col gap-4 text-base font-medium opacity-90">
+            <Link href="/#tools-sites" onClick={() => setIsOpen(false)} className="transition-colors hover:text-[var(--accent)]">Tools &amp; Sites</Link>
             <Link href="/#channels" onClick={() => setIsOpen(false)} className="transition-colors hover:text-[var(--accent)]">Channels</Link>
             <Link href="/#products" onClick={() => setIsOpen(false)} className="transition-colors hover:text-[var(--accent)]">Products</Link>
             <Link href="/#services" onClick={() => setIsOpen(false)} className="transition-colors hover:text-[var(--accent)]">For Brands</Link>
